@@ -1,211 +1,389 @@
-<!-- ================= 1. HERO BANNER ================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Gopi%20Krishnan%20K&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=AI%20%26%20Data%20Science%20Undergraduate%20%7C%20Machine%20Learning%20Enthusiast&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00D4FF&height=190&section=header&text=GOPI%20KRISHNAN%20K&fontSize=44&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%26DS%20STUDENT%20%7C%20DATA%20ANALYTICS&descAlignY=62&descSize=18" width="100%"/>
 
-<!-- ================= 2. TYPING HEADER ================= -->
-<a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Undergraduate;Machine+Learning+%7C+Python+%7C+SQL+Enthusiast;Building+Real-Time+AQI+Prediction+Systems;Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
-</a>
+# AI&DS STUDENT | DATA ANALYTICS
 
-<!-- Quick contact / connect row -->
-📍 Ranipet, Tamil Nadu, India &nbsp;|&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:gopikrishnan637405@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/gopi-krishnan-k-a921ba30a)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/gopikrishnan2006)
-
-</div>
+**Python • SQL • Excel • Power BI • Tableau • Data Visualization • Statistics • AI Applications**
 
 <br>
 
-<!-- ================= 3. CODE-BLOCK ABOUT ME ================= -->
-### 🧑‍💻 About Me
+<a href="https://gopikrishnank.netlify.app">
+  <img src="https://img.shields.io/badge/🌐%20Portfolio-0066FF?style=for-the-badge" alt="Portfolio"/>
+</a>
+<a href="mailto:gopikrishnan637405@gmail.com">
+  <img src="https://img.shields.io/badge/Email-00A9FF?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/gopi-krishnan-k-a921ba30a">
+  <img src="https://img.shields.io/badge/LinkedIn-0066FF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/gopikrishnan2006">
+  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+## 👋 About Me
+
+I am **Gopi Krishnan K**, an **AI&DS student focused on data analytics**.
+
+I work with data using **Python, SQL, statistics, Excel, Power BI, Tableau, Pandas, NumPy, Matplotlib, and Seaborn**. My practical work involves data cleaning, exploration, analysis, visualization, identifying patterns, and communicating meaningful insights.
+
+I also build **AI applications** and data-driven systems as part of my Artificial Intelligence and Data Science work.
 
 ```python
 class GopiKrishnanK:
-    def __init__(self):
-        self.name = "Gopi Krishnan K"
-        self.location = "Ranipet, Tamil Nadu, India"
-        self.degree = "B.Tech - AI & Data Science (Annai Mira College of Engineering and Technology)"
-        self.cgpa = 8.36
-        self.year = "Third Year"
 
-        self.stack = {
-            "languages": ["Python", "Java", "SQL"],
-            "data_science": ["Pandas", "NumPy", "Scikit-Learn"],
-            "tools": ["Git", "GitHub", "VS Code", "Jupyter Notebook", "DSA"]
-        }
+    name = "Gopi Krishnan K"
+    role = "AI&DS Student | Data Analytics"
 
-        self.currently_learning = [
-            "Deep Learning",
-            "Advanced Data Structures & Algorithms",
-            "Cloud Fundamentals (AWS)"
-        ]
+    education = {
+        "degree": "B.Tech Artificial Intelligence & Data Science",
+        "college": "Annai Mira College of Engineering and Technology, Ranipet",
+        "status": "Final Year",
+        "cgpa": "8.37"
+    }
 
-        self.fun_fact = "Completed NPCI GeekStreak60 - a 60-day Problem of the Day streak on GeeksforGeeks 🔥"
+    analytics = [
+        "Data Cleaning",
+        "Data Analysis",
+        "Exploratory Data Analysis",
+        "Data Visualization",
+        "Statistical Analysis",
+        "SQL Analysis",
+        "Dashboard Development"
+    ]
 
-    def motto(self):
-        return "Turning raw data into real-world insights, one model at a time 🚀"
+    tools = [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "Tableau",
+        "Pandas",
+        "NumPy",
+        "Matplotlib",
+        "Seaborn"
+    ]
 
+    ai_applications = [
+        "AI Applications",
+        "RAG",
+        "Natural Language Processing"
+    ]
 
-me = GopiKrishnanK()
-print(me.motto())
+    location = "Ranipet, Tamil Nadu, India"
 ```
 
-<br>
+---
 
-<!-- ================= 4. TECH BADGES ================= -->
-### 🛠️ Tech Stack
+## 📊 Data Analytics
 
-**Languages**
+My primary technical focus is **data analytics**.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+| Area                     | Skills                             |
+| ------------------------ | ---------------------------------- |
+| 🐍 Programming           | Python                             |
+| 🗄️ Database             | SQL                                |
+| 📑 Spreadsheet           | Excel                              |
+| 📊 Business Intelligence | Power BI                           |
+| 📈 Visualization         | Tableau, Matplotlib, Seaborn       |
+| 🔎 Data Analysis         | Pandas, NumPy                      |
+| 📐 Statistics            | Descriptive & Exploratory Analysis |
+| 🤖 AI                    | AI Applications, RAG, NLP          |
 
-**Data Science & Machine Learning**
+---
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+## 🛠️ Technical Skills
 
-**Databases**
+### Programming & Data
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0066FF?style=for-the-badge\&logo=python\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-00A9FF?style=for-the-badge\&logo=postgresql\&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
 
-**Tools & Platforms**
+### Data Visualization & Analytics
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-00A9FF?style=for-the-badge\&logo=tableau\&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0066FF?style=for-the-badge\&logo=python\&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-00A9FF?style=for-the-badge\&logo=python\&logoColor=white)
 
-<br>
+### AI & Development
 
-<!-- ================= 5 & 6. GITHUB STATS + TOP LANGUAGES ================= -->
-### 📊 GitHub Stats
+![Artificial Intelligence](https://img.shields.io/badge/AI%20Applications-0066FF?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-00A9FF?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-0066FF?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
+
+---
+
+# 🚀 Featured Projects
+
+## 1. 📊 DataNova AI — Intelligent Data Analysis SaaS Platform
+
+**DataNova AI** is an intelligent data analytics platform designed to help users work with datasets, explore information, generate insights, and visualize analytical results.
+
+### Key Features
+
+* Data uploading and exploration
+* Data cleaning and analysis workflow
+* Data visualization
+* Automated analytical insights
+* AI-powered interaction with data
+* User-focused analytics workflow
+
+**Technologies:**
+`Python` `Data Analytics` `AI` `Data Visualization` `SaaS`
+
+🔗 **[View DataNova AI Repository](https://github.com/gopikrishnan2006/DataNova-AI)**
+
+---
+
+## 2. 🌍 Smart AQI Prediction System
+
+A data-driven application focused on analyzing air-quality information and providing AQI-related insights and health-oriented recommendations.
+
+### Key Features
+
+* AQI data collection and analysis
+* Data preprocessing
+* Air-quality trend analysis
+* Predictive analysis
+* Visualization of AQI information
+* Health advisory information
+
+**Technologies:**
+`Python` `Data Analytics` `Pandas` `Visualization` `APIs`
+
+🔗 **[View Smart AQI Prediction Repository](https://github.com/gopikrishnan2006/Smart-AQI-Prediction-system)**
+
+---
+
+## 3. 🏥 MediRAG — Healthcare Document Assistant
+
+**MediRAG** is an AI-based healthcare document assistant that helps users retrieve relevant information from healthcare documents through natural-language interaction.
+
+### Key Features
+
+* Healthcare document processing
+* Document-based information retrieval
+* Natural-language questions
+* AI-assisted document interaction
+* Retrieval-Augmented Generation
+
+**Technologies:**
+`Python` `RAG` `AI` `NLP`
+
+🔗 **[View MediRAG Repository](https://github.com/gopikrishnan2006/rag)**
+
+---
+
+# 🎓 Education
+
+## B.Tech — Artificial Intelligence & Data Science
+
+**Annai Mira College of Engineering and Technology, Ranipet**
+
+🎓 **Final Year**
+📊 **Current CGPA: 8.37**
+
+---
+
+## 12th Grade
+
+**Government Higher Secondary School, Rasathupuram, Ranipet**
+
+📊 **Percentage: 82%**
+
+---
+
+# 📈 Data Analytics Workflow
+
+```text
+              RAW DATA
+                  │
+                  ▼
+        ┌──────────────────┐
+        │  Data Collection │
+        └────────┬─────────┘
+                 ▼
+        ┌──────────────────┐
+        │   Data Cleaning  │
+        └────────┬─────────┘
+                 ▼
+        ┌──────────────────┐
+        │  Data Exploration│
+        └────────┬─────────┘
+                 ▼
+        ┌──────────────────┐
+        │   Data Analysis  │
+        └────────┬─────────┘
+                 ▼
+        ┌──────────────────┐
+        │ Data Visualization│
+        └────────┬─────────┘
+                 ▼
+        ┌──────────────────┐
+        │ Meaningful Insights│
+        └────────┬─────────┘
+                 ▼
+          DATA-DRIVEN
+           DECISIONS
+```
+
+---
+
+# 💡 What I Work With
+
+```text
+Python
+   │
+   ├── Pandas
+   ├── NumPy
+   ├── Matplotlib
+   └── Seaborn
+
+SQL
+   │
+   ├── Data Extraction
+   ├── Data Filtering
+   ├── Aggregation
+   └── Data Analysis
+
+Visualization
+   │
+   ├── Power BI
+   ├── Tableau
+   ├── Excel
+   ├── Matplotlib
+   └── Seaborn
+
+AI Applications
+   │
+   ├── RAG
+   ├── NLP
+   └── Intelligent Applications
+```
+
+---
+
+# 📊 GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=gopikrishnan2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopikrishnan2006&layout=compact&theme=tokyonight&hide_border=true" width="38%" />
+<img src="https://github-readme-stats.vercel.app/api?username=gopikrishnan2006&show_icons=true&theme=tokyonight&hide_border=true" width="48%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gopikrishnan2006&layout=compact&theme=tokyonight&hide_border=true" width="40%"/>
 
 </div>
 
-<br>
+---
 
-<!-- ================= 7. STREAK STATS ================= -->
+# 🔥 GitHub Streak
+
 <div align="center">
 
 <img src="https://github-readme-streak-stats.demolab.com?user=gopikrishnan2006&theme=tokyonight&hide_border=true" width="70%"/>
 
 </div>
 
-<br>
+---
 
-<!-- ================= 8. ACTIVITY GRAPH ================= -->
-### 📈 Activity Graph
+# 🏆 Achievements
 
-<div align="center">
+### 🔥 NPCI GeekStreak60
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=gopikrishnan2006&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+Successfully completed the **60-Day Problem of the Day challenge on GeeksforGeeks**, demonstrating consistency, analytical thinking, coding discipline, and problem-solving practice.
 
-</div>
+---
 
-<br>
+# 💪 Strengths
 
-<!-- ================= 9. TROPHY WALL ================= -->
-### 🏆 Trophy Wall
+`Analytical Thinking`
 
-<div align="center">
+`Problem Solving`
 
-<img src="https://github-profile-trophy.vercel.app/?username=gopikrishnan2006&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="100%"/>
+`Data Interpretation`
 
-</div>
+`Communication`
 
-<br>
+`Quick Learning`
 
-<!-- ================= 10. EXPERIENCE & TRAINING ================= -->
-### 💼 Experience & Training
+`Team Collaboration`
 
-<details>
-<summary><b>🎯 NPCI GeekStreak60 — GeeksforGeeks (Problem Solving Program)</b></summary>
-<br>
+`Attention to Detail`
 
-- **Duration:** 60 Days
-- **Focus:** Daily "Problem of the Day" coding challenge
-- **Impact:**
-  - Solved consistent daily DSA problems across arrays, strings, trees, and graphs
-  - Built coding discipline, analytical thinking, and time-bound problem-solving skills
-  - Successfully completed the full 60-day streak
+---
 
-</details>
-
-<details>
-<summary><b>🔬 AI/ML Project Development — Academic Mini Projects</b></summary>
-<br>
-
-- **Role:** Student Developer / Project Lead
-- **Focus:** Air Quality Prediction & Health Advisory Systems
-- **Impact:**
-  - Designed and trained ML models for real-time AQI prediction
-  - Built health advisory logic based on predicted AQI levels
-  - Performed feature importance analysis to identify key pollution drivers (e.g., PM2.5)
-
-</details>
-
-<br>
-
-<!-- ================= 11. FEATURED PROJECTS ================= -->
-### 🚀 Featured Projects
+# 🌐 Portfolio
 
 <div align="center">
 
-| Project | Tech Stack | Description | Key Highlights |
-|:---:|:---:|:---:|:---:|
-| **[Smart AQI Prediction System](https://github.com/gopikrishnan2006)** | Python, Machine Learning, REST APIs | Real-time Air Quality Index prediction platform integrating live API data with ML models | Generates real-time health advisory recommendations based on predicted AQI levels |
-| **[EcoRoute: Air Quality Prediction & Health Advisory](https://github.com/gopikrishnan2006)** | Python, Random Forest, Data Visualization, Scikit-Learn | Random Forest-based AQI prediction model with in-depth data visualization and feature importance analysis | Identified **PM2.5** as the major contributing factor to AQI through feature importance ranking |
+### **AI&DS STUDENT | DATA ANALYTICS**
 
-</div>
+Explore my complete portfolio, projects, skills, education, resume, and contact information.
 
 <br>
 
-<!-- ================= 12. ACHIEVEMENTS ================= -->
-### 🏅 Achievements
+<a href="https://gopikrishnank.netlify.app">
+  <img src="https://img.shields.io/badge/🌐%20VISIT%20MY%20PORTFOLIO-0066FF?style=for-the-badge" alt="Visit Portfolio"/>
+</a>
+
+</div>
+
+---
+
+# 📄 Resume
 
 <div align="center">
 
-| 🏆 Achievement | 📝 Details |
-|:---:|:---:|
-| **NPCI GeekStreak60** | Successfully completed the 60-Day "Problem of the Day" Challenge on GeeksforGeeks, demonstrating consistency, coding discipline, and strong analytical thinking |
+<a href="https://gopikrishnank.netlify.app">
+  <img src="https://img.shields.io/badge/📄%20VIEW%20RESUME-00A9FF?style=for-the-badge" alt="View Resume"/>
+</a>
 
 </div>
 
-<br>
+---
 
-<!-- ================= 13. EDUCATION + CURRENTLY LEARNING + FOOTER ================= -->
-### 🎓 Education
-
-> **B.Tech — Artificial Intelligence & Data Science**
-> Annai Mira College of Engineering and Technology
-> CGPA: **8.36** | Currently in Third Year
-
-### 📚 Currently Learning
-
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![DSA](https://img.shields.io/badge/Advanced%20DSA-3776AB?style=flat-square&logo=leetcode&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS%20Fundamentals-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-
-### 💪 Strengths
-
-`Analytical Thinking` &nbsp; `Quick Learner` &nbsp; `Problem Solving` &nbsp; `Self-Motivated` &nbsp; `Team Collaboration`
-
-<br>
+# 🤝 Connect With Me
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+📧 **Email:**
+[gopikrishnan637405@gmail.com](mailto:gopikrishnan637405@gmail.com)
 
-**Thanks for visiting! Feel free to connect and collaborate 🤝**
+💼 **LinkedIn:**
+[linkedin.com/in/gopi-krishnan-k-a921ba30a](https://www.linkedin.com/in/gopi-krishnan-k-a921ba30a)
+
+💻 **GitHub:**
+[github.com/gopikrishnan2006](https://github.com/gopikrishnan2006)
+
+🌐 **Portfolio:**
+[gopikrishnank.netlify.app](https://gopikrishnank.netlify.app)
 
 </div>
+
+---
+
+<div align="center">
+
+## AI&DS STUDENT | DATA ANALYTICS
+
+**Data • Insights • Visualization • AI Applications**
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,100:00D4FF&height=120&section=footer" width="100%"/>
+
+**Thanks for visiting my profile! 🤝**
+
+</div>
+
